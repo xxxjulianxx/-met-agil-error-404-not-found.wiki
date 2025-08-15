@@ -1,6 +1,6 @@
-# 📦 Requerimientos para una App de Delivery
+#  Requerimientos para una App de Delivery
 
-## ✅ Requerimientos Funcionales
+##  Requerimientos Funcionales
 
 1. **Registro y autenticación de usuarios**
    - Permitir a los usuarios registrarse como cliente o repartidor.
@@ -40,7 +40,7 @@
 
 ---
 
-## 🚫 Requerimientos No Funcionales
+##  Requerimientos No Funcionales
 
 1. **Disponibilidad**
    - La app debe tener al menos un 99.5% de tiempo activo.
