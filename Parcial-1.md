@@ -41,24 +41,6 @@ Definir el backlog inicial, estimar capacidad del equipo, determinar la velocida
 
 ---
 
-### Soporte y seguimiento
-9. **Canal de soporte en línea**  
-   Como **cliente**, quiero abrir tickets de soporte en línea para resolver mis inquietudes sin ir a una oficina.  
-
-10. **Seguimiento de incidentes**  
-   Como **cliente**, quiero consultar el estado de mis tickets para dar seguimiento a mis solicitudes.  
-
----
-
-### Administración interna
-11. **Gestión de usuarios**  
-   Como **administrador**, quiero revisar la base de usuarios registrados para mantener control sobre la plataforma.  
-
-12. **Acciones rápidas**  
-   Como **administrador**, quiero poder suspender, habilitar o resetear cuentas de clientes para responder ante incidentes o fraudes.  
-
----
-
 ## Mapas de Historias de Usuario
 
 ### Mapa 1 – Cliente (Enfoque en autoservicio)
