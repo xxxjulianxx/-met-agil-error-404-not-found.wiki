@@ -152,6 +152,30 @@ Justificación:
 
 ---
 
+### Explicación del cálculo de Sprints
+
+1. **Velocidad del equipo**  
+   - El equipo tiene una **velocidad de 64 puntos por sprint**, calculada a partir de la capacidad de sus integrantes y sus niveles de dedicación.  
+   - Esta velocidad representa la cantidad de esfuerzo (en puntos de historia) que el equipo puede completar en un sprint de 2 semanas.
+
+2. **Backlog total estimado**  
+   - Todas las Historias de Usuario suman **89 puntos** según la estimación realizada con PlanIT Poker.  
+   - Este valor corresponde al esfuerzo total necesario para desarrollar la primera versión de la plataforma digital.
+
+3. **Cálculo de los sprints necesarios**  
+   - Se divide el backlog total entre la velocidad del equipo:  
+     \[
+     \text{Sprints necesarios} = \lceil \frac{89}{64} \rceil = 2
+     \]  
+   - Como el resultado es **1.39**, se redondea hacia arriba, por lo tanto son necesarios **2 sprints**.
+
+4. **Interpretación del resultado**  
+   - **Sprint 1**: se desarrollarán las funcionalidades críticas (registro, login, gestión de perfil, consulta de cuentas, pagos y notificaciones).  
+   - **Sprint 2**: se completará la primera versión con transferencias, soporte en línea y el módulo de administración.  
+
+
+
+
 
 
 
