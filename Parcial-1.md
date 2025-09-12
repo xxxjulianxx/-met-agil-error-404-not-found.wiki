@@ -20,38 +20,24 @@ Definir el backlog inicial, estimar capacidad del equipo, determinar la velocida
 
 ---
 
-##  Historias de Usuario
+##  Historias de Usuario - Plataforma Digital
 
-### Seguridad y registro
-1. **Registro seguro**  
-   Como **cliente**, quiero registrarme en la plataforma de manera segura para acceder a los servicios digitales.  
+| ID   | Historia de Usuario                                                                 | Criterios de Aceptación                                                                                                                                                                                                                                       | Prioridad |
+|------|--------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| HU1  | Como usuario, quiero registrarme en el portal para acceder a mis productos y servicios. | - Valida correo único.<br>- Contraseña segura.<br>- Envía correo de confirmación.                                                                                                                                                                               | Alta      |
+| HU2  | Como usuario, quiero iniciar sesión de forma segura para proteger mis datos.          | - Autenticación en 2 pasos utilizando el correo con el que se realizó el registro.<br>- Bloqueo tras 3 intentos fallidos.<br>- Permite recuperar contraseña.<br>- Permite cambiar el correo.                                                                  | Alta      |
+| HU3  | Como usuario, quiero actualizar mis datos personales para mantener mi información al día. | - Cambios reflejados en la base de datos.<br>- Se enviará una notificación por correo de cambios guardados (como el correo o el número de teléfono).                                                                                                           | Media     |
+| HU4  | Como usuario, quiero consultar mi saldo y últimos movimientos para conocer el estado de mi cuenta. | - Muestra saldo actualizado y 10 últimos movimientos.<br>- Cada movimiento incluye fecha, hora, concepto y monto.                                                                                                                                              | Alta      |
+| HU5  | Como usuario, quiero realizar pagos en línea para agilizar mis transacciones.         | - Permite ingresar monto y destino.<br>- Genera comprobante descargable en PDF.<br>- Envía notificación en tiempo real (SMS o push) al confirmar pago.<br>- Muestra resumen de la transacción antes de confirmar (monto, origen, destino, concepto).          | Alta      |
+| HU6  | Como usuario, quiero transferir fondos a cuentas frecuentes para ahorrar tiempo.      | - Permite guardar cuentas como "frecuentes".<br>- Muestra resumen de la transferencia antes de confirmar (monto, origen, destino, concepto).                                                                                                                  | Alta      |
+| HU7  | Como usuario, quiero recibir notificaciones de mis operaciones para tener mayor confianza. | - Notificaciones visibles en el portal y por correo.<br>- Incluyen fecha y monto.                                                                                                                                                                             | Media     |
+| HU8  | Como usuario, quiero acceder a soporte en línea para resolver dudas rápidamente.      | - Chat o formulario de tickets.<br>- El sistema muestra un tiempo estimado de respuesta.<br>- Si el contacto es fuera de horario, se dirige automáticamente al formulario de tickets.                                                                          | Alta      |
+| HU9  | Como usuario, quiero ver el estado de mis incidentes reportados para conocer su progreso. | - Lista de tickets con estado y fecha de última actualización.<br>- Posibilidad de ver historial completo de conversaciones.<br>- Cada ticket muestra estado actual (Abierto, En progreso, Resuelto, Cerrado).                                                 | Media     |
+| HU10 | Como administrador, quiero ver la base de usuarios registrados para monitorear la plataforma. | - Tabla con filtros por estado (activo, inactivo, bloqueado) y rango de fechas.<br>- Cada fila muestra nombre, correo, fecha de registro y estado actual.                                                                                                     | Media     |
+| HU11 | Como administrador, quiero bloquear o reactivar cuentas para mantener la seguridad.  | - Registra actividad administrativa.<br>- Si una cuenta es bloqueada, el sistema envía notificación al usuario afectado.<br>- El administrador puede revertir el bloqueo o la reactivación.                                                                  | Alta      |
+| HU12 | Como administrador, quiero generar reportes de actividad para tomar decisiones rápidas. | - Exportar reportes en PDF y Excel.<br>- Filtros por rango de fechas.<br>- Los reportes incluyen gráficas y tablas para facilitar análisis.                                                                                                                    | Baja      |
 
-2. **Autenticación y login**  
-   Como **cliente**, quiero iniciar sesión con usuario y contraseña de forma segura para proteger mi información.  
 
-3. **Gestión de perfil**  
-   Como **cliente**, quiero actualizar mis datos personales en el perfil para mantener mi información al día.  
-
----
-
-### Consultas y operaciones
-4. **Consulta de cuenta**  
-   Como **cliente**, quiero consultar información esencial de mi cuenta (saldo, movimientos recientes) para tener control de mis finanzas.  
-
-5. **Pagos simples**  
-   Como **cliente**, quiero realizar pagos a servicios básicos desde la plataforma para mayor comodidad.  
-
-6. **Transferencias simples**  
-   Como **cliente**, quiero realizar transferencias rápidas entre cuentas para mover mi dinero fácilmente.  
-
----
-
-### Notificaciones y confianza
-7. **Notificaciones de operaciones**  
-   Como **cliente**, quiero recibir notificaciones cada vez que realizo un pago o transferencia para tener confianza en mis transacciones.  
-
-8. **Confirmaciones claras**  
-   Como **cliente**, quiero visualizar confirmaciones claras en pantalla después de cada operación para estar seguro de que se realizó correctamente.  
 
 ---
 
