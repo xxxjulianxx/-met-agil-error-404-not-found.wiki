@@ -166,21 +166,4 @@ Justificación:
 
 ---
 
-## Sprint 0 (Fase Inicial)
 
-### Objetivos
-- Definir backlog inicial.  
-- Establecer historia base y referencia de puntos.  
-- Estimar velocidad del equipo.  
-- Priorización con PlanIT Poker.  
-- Preparación del entorno de desarrollo, repositorio Git y CI/CD inicial.  
-
-### Entregables
-- Wiki con planeación inicial (este documento).  
-- Repositorio Git creado y estructurado.  
-- Documentación de backlog inicial.  
-- Configuración básica de ramas (main/dev/feature).  
-
----
-
-**Nota final:** La priorización y estimaciones fueron realizadas mediante dinámica de **PlanIT Poker** y registradas en video como evidencia.  
